@@ -1,0 +1,490 @@
+[
+  {
+    "epoch": 1,
+    "started": "2026-12-12T21:40:13+08:00",
+    "finished": "2026-12-12T21:40:21+08:00",
+    "wall_seconds": 7.784,
+    "order_sha256": "a0b2cbaf684923d6dc7cb8a9608c2e096a5b8e9f5dae876640794e186bd87f8b",
+    "train": {
+      "positions": 1562641,
+      "batches": 6105,
+      "total_loss": 0.5824247328458373,
+      "constant_total_loss": 0.5826425589322615,
+      "value_bce": 0.692424061603723,
+      "value_constant_bce": 0.6931426303504806,
+      "style_bce": 0.509091816700848,
+      "style_stm_bce": 0.5097134417201657,
+      "style_opp_bce": 0.5084701916815303,
+      "style_constant_bce": 0.5089758446534487,
+      "mean_target_value": 0.4984916561129524,
+      "mean_target_style_stm": 0.20624896401146053,
+      "mean_target_style_opp": 0.20629587908934047
+    },
+    "validation": {
+      "positions": 87727,
+      "batches": 343,
+      "total_loss": 0.5748794716780797,
+      "constant_total_loss": 0.5774665494966191,
+      "value_bce": 0.6930823401310517,
+      "value_constant_bce": 0.6931421023320058,
+      "style_bce": 0.49607752881932204,
+      "style_stm_bce": 0.49600076397289017,
+      "style_opp_bce": 0.4961542936657539,
+      "style_constant_bce": 0.5003495142730281,
+      "mean_target_value": 0.49840414011649775,
+      "mean_target_style_stm": 0.19985820916526595,
+      "mean_target_style_opp": 0.1998835773753894,
+      "mean_pred_value": 0.5045308762875537,
+      "value_brier": 0.18358225726281127,
+      "mean_pred_style_stm": 0.20402784176697472,
+      "mean_pred_style_opp": 0.2038198979783466,
+      "style_rmse": 0.18415236691636436,
+      "style_agreement": {
+        "game_sides": 2000,
+        "overall_style_correlation": 0.3375786737424697,
+        "centered_within_outcome_correlation": 0.33520113517227457,
+        "grouped_by_result": {
+          "loss": {
+            "game_sides": 730,
+            "correlation": 0.305052530965069
+          },
+          "draw": {
+            "game_sides": 540,
+            "correlation": 0.4065733147315161
+          },
+          "win": {
+            "game_sides": 730,
+            "correlation": 0.3063245481712439
+          }
+        }
+      }
+    }
+  },
+  {
+    "epoch": 2,
+    "started": "2026-12-12T21:40:21+08:00",
+    "finished": "2026-12-12T21:40:29+08:00",
+    "wall_seconds": 8.001,
+    "order_sha256": "6b635ececf073d9c29a2935644acaacd277315b04a09ae3bcba0f556970972ae",
+    "train": {
+      "positions": 1562641,
+      "batches": 6105,
+      "total_loss": 0.5790623142242519,
+      "constant_total_loss": 0.5826425589322615,
+      "value_bce": 0.6912066338368794,
+      "value_constant_bce": 0.6931426303504806,
+      "style_bce": 0.5042994036293299,
+      "style_stm_bce": 0.5042351689558199,
+      "style_opp_bce": 0.5043636383028399,
+      "style_constant_bce": 0.5089758446534487,
+      "mean_target_value": 0.4984916561129524,
+      "mean_target_style_stm": 0.20624896401146053,
+      "mean_target_style_opp": 0.20629587908934047
+    },
+    "validation": {
+      "positions": 87727,
+      "batches": 343,
+      "total_loss": 0.5740879180839651,
+      "constant_total_loss": 0.5774665494966191,
+      "value_bce": 0.6927472207847821,
+      "value_constant_bce": 0.6931421023320058,
+      "style_bce": 0.4949816837618928,
+      "style_stm_bce": 0.49493833394757863,
+      "style_opp_bce": 0.4950250335762069,
+      "style_constant_bce": 0.5003495142730281,
+      "mean_target_value": 0.49840414011649775,
+      "mean_target_style_stm": 0.19985820916526595,
+      "mean_target_style_opp": 0.1998835773753894,
+      "mean_pred_value": 0.4967011573354699,
+      "value_brier": 0.18341407000613283,
+      "mean_pred_style_stm": 0.20577000678217475,
+      "mean_pred_style_opp": 0.2056054280629218,
+      "style_rmse": 0.18320276982629838,
+      "style_agreement": {
+        "game_sides": 2000,
+        "overall_style_correlation": 0.3719314954042208,
+        "centered_within_outcome_correlation": 0.3707238257285662,
+        "grouped_by_result": {
+          "loss": {
+            "game_sides": 730,
+            "correlation": 0.3519497000037612
+          },
+          "draw": {
+            "game_sides": 540,
+            "correlation": 0.41834080038192856
+          },
+          "win": {
+            "game_sides": 730,
+            "correlation": 0.3516478151260172
+          }
+        }
+      }
+    }
+  },
+  {
+    "epoch": 3,
+    "started": "2026-12-12T21:40:29+08:00",
+    "finished": "2026-12-12T21:40:36+08:00",
+    "wall_seconds": 7.68,
+    "order_sha256": "74f679580d3c0e597812c52adae447b50a612d8486645799ab8494b6e8677719",
+    "train": {
+      "positions": 1562641,
+      "batches": 6105,
+      "total_loss": 0.5777798084180021,
+      "constant_total_loss": 0.5826425589322615,
+      "value_bce": 0.6898837062629458,
+      "value_constant_bce": 0.6931426303504806,
+      "style_bce": 0.5030438457540767,
+      "style_stm_bce": 0.5029995160395616,
+      "style_opp_bce": 0.5030881754685916,
+      "style_constant_bce": 0.5089758446534487,
+      "mean_target_value": 0.4984916561129524,
+      "mean_target_style_stm": 0.20624896401146053,
+      "mean_target_style_opp": 0.20629587908934047
+    },
+    "validation": {
+      "positions": 87727,
+      "batches": 343,
+      "total_loss": 0.5729326604553451,
+      "constant_total_loss": 0.5774665494966191,
+      "value_bce": 0.6914118942365179,
+      "value_constant_bce": 0.6931421023320058,
+      "style_bce": 0.49394647529732844,
+      "style_stm_bce": 0.493911805585298,
+      "style_opp_bce": 0.49398114500935886,
+      "style_constant_bce": 0.5003495142730281,
+      "mean_target_value": 0.49840414011649775,
+      "mean_target_style_stm": 0.19985820916526595,
+      "mean_target_style_opp": 0.1998835773753894,
+      "mean_pred_value": 0.5063237093469463,
+      "value_brier": 0.1827467871394917,
+      "mean_pred_style_stm": 0.20451284487820473,
+      "mean_pred_style_opp": 0.2048676878410748,
+      "style_rmse": 0.18228396175520337,
+      "style_agreement": {
+        "game_sides": 2000,
+        "overall_style_correlation": 0.3925031681626663,
+        "centered_within_outcome_correlation": 0.3918903908536896,
+        "grouped_by_result": {
+          "loss": {
+            "game_sides": 730,
+            "correlation": 0.3814396329669869
+          },
+          "draw": {
+            "game_sides": 540,
+            "correlation": 0.4212930200323492
+          },
+          "win": {
+            "game_sides": 730,
+            "correlation": 0.3796178177938393
+          }
+        }
+      }
+    }
+  },
+  {
+    "epoch": 4,
+    "started": "2026-12-12T21:40:37+08:00",
+    "finished": "2026-12-12T21:40:44+08:00",
+    "wall_seconds": 7.741,
+    "order_sha256": "6138bd97862b1d997ad51645935debdb98d008d3d66da4e4fe6dae6f16409ce6",
+    "train": {
+      "positions": 1562641,
+      "batches": 6105,
+      "total_loss": 0.5757480804768375,
+      "constant_total_loss": 0.5826425589322615,
+      "value_bce": 0.6867325083360158,
+      "value_constant_bce": 0.6931426303504806,
+      "style_bce": 0.5017584313955211,
+      "style_stm_bce": 0.5017269085891229,
+      "style_opp_bce": 0.5017899542019193,
+      "style_constant_bce": 0.5089758446534487,
+      "mean_target_value": 0.4984916561129524,
+      "mean_target_style_stm": 0.20624896401146053,
+      "mean_target_style_opp": 0.20629587908934047
+    },
+    "validation": {
+      "positions": 87727,
+      "batches": 343,
+      "total_loss": 0.5709985253238175,
+      "constant_total_loss": 0.5774665494966191,
+      "value_bce": 0.6879171774052725,
+      "value_constant_bce": 0.6931421023320058,
+      "style_bce": 0.4930527266721981,
+      "style_stm_bce": 0.4930227061676425,
+      "style_opp_bce": 0.49308274717675377,
+      "style_constant_bce": 0.5003495142730281,
+      "mean_target_value": 0.49840414011649775,
+      "mean_target_style_stm": 0.19985820916526595,
+      "mean_target_style_opp": 0.1998835773753894,
+      "mean_pred_value": 0.492106799506135,
+      "value_brier": 0.18101566603670285,
+      "mean_pred_style_stm": 0.20195607461602325,
+      "mean_pred_style_opp": 0.2027084236124188,
+      "style_rmse": 0.18147367705459622,
+      "style_agreement": {
+        "game_sides": 2000,
+        "overall_style_correlation": 0.4104982675399355,
+        "centered_within_outcome_correlation": 0.40995681143381746,
+        "grouped_by_result": {
+          "loss": {
+            "game_sides": 730,
+            "correlation": 0.40673565326803185
+          },
+          "draw": {
+            "game_sides": 540,
+            "correlation": 0.42197027977217433
+          },
+          "win": {
+            "game_sides": 730,
+            "correlation": 0.40413243033951
+          }
+        }
+      }
+    }
+  },
+  {
+    "epoch": 5,
+    "started": "2026-12-12T21:40:44+08:00",
+    "finished": "2026-12-12T21:40:52+08:00",
+    "wall_seconds": 7.948,
+    "order_sha256": "a44187415116547993c8949ae726727ffec54dfcc1914621fcd539be1ab62b31",
+    "train": {
+      "positions": 1562641,
+      "batches": 6105,
+      "total_loss": 0.57185860688114,
+      "constant_total_loss": 0.5826425589322615,
+      "value_bce": 0.6791128682515585,
+      "value_constant_bce": 0.6931426303504806,
+      "style_bce": 0.5003557362772837,
+      "style_stm_bce": 0.5003250938849062,
+      "style_opp_bce": 0.5003863786696612,
+      "style_constant_bce": 0.5089758446534487,
+      "mean_target_value": 0.4984916561129524,
+      "mean_target_style_stm": 0.20624896401146053,
+      "mean_target_style_opp": 0.20629587908934047
+    },
+    "validation": {
+      "positions": 87727,
+      "batches": 343,
+      "total_loss": 0.5679492824295868,
+      "constant_total_loss": 0.5774665494966191,
+      "value_bce": 0.6815026310994551,
+      "value_constant_bce": 0.6931421023320058,
+      "style_bce": 0.4922470202173749,
+      "style_stm_bce": 0.49221824314794105,
+      "style_opp_bce": 0.49227579728680865,
+      "style_constant_bce": 0.5003495142730281,
+      "mean_target_value": 0.49840414011649775,
+      "mean_target_style_stm": 0.19985820916526595,
+      "mean_target_style_opp": 0.1998835773753894,
+      "mean_pred_value": 0.4971977773693415,
+      "value_brier": 0.17788079565296425,
+      "mean_pred_style_stm": 0.20331063133150065,
+      "mean_pred_style_opp": 0.20317503909737644,
+      "style_rmse": 0.18071443575384458,
+      "style_agreement": {
+        "game_sides": 2000,
+        "overall_style_correlation": 0.43606971114547405,
+        "centered_within_outcome_correlation": 0.43462844746439666,
+        "grouped_by_result": {
+          "loss": {
+            "game_sides": 730,
+            "correlation": 0.43322611544677947
+          },
+          "draw": {
+            "game_sides": 540,
+            "correlation": 0.44249654442014996
+          },
+          "win": {
+            "game_sides": 730,
+            "correlation": 0.4302927156780052
+          }
+        }
+      }
+    }
+  },
+  {
+    "epoch": 6,
+    "started": "2026-12-12T21:40:52+08:00",
+    "finished": "2026-12-12T21:41:00+08:00",
+    "wall_seconds": 8.098,
+    "order_sha256": "ae92dfaa2ca081901ebd2242f869682ac80adf999fe7f31ba9396ff20b04e596",
+    "train": {
+      "positions": 1562641,
+      "batches": 6105,
+      "total_loss": 0.5646033043794839,
+      "constant_total_loss": 0.5826425589322615,
+      "value_bce": 0.6632441966107648,
+      "value_constant_bce": 0.6931426303504806,
+      "style_bce": 0.4988426790288342,
+      "style_stm_bce": 0.49880733935634836,
+      "style_opp_bce": 0.4988780187013201,
+      "style_constant_bce": 0.5089758446534487,
+      "mean_target_value": 0.4984916561129524,
+      "mean_target_style_stm": 0.20624896401146053,
+      "mean_target_style_opp": 0.20629587908934047
+    },
+    "validation": {
+      "positions": 87727,
+      "batches": 343,
+      "total_loss": 0.5646344167358339,
+      "constant_total_loss": 0.5774665494966191,
+      "value_bce": 0.6736577550660762,
+      "value_constant_bce": 0.6931421023320058,
+      "style_bce": 0.4919521615722964,
+      "style_stm_bce": 0.49193712222490127,
+      "style_opp_bce": 0.4919672009196914,
+      "style_constant_bce": 0.5003495142730281,
+      "mean_target_value": 0.49840414011649775,
+      "mean_target_style_stm": 0.19985820916526595,
+      "mean_target_style_opp": 0.1998835773753894,
+      "mean_pred_value": 0.4836778290055876,
+      "value_brier": 0.17413976599184258,
+      "mean_pred_style_stm": 0.21063947501732502,
+      "mean_pred_style_opp": 0.21023215134660445,
+      "style_rmse": 0.18040154419535667,
+      "style_agreement": {
+        "game_sides": 2000,
+        "overall_style_correlation": 0.45516340898683083,
+        "centered_within_outcome_correlation": 0.45308579882544864,
+        "grouped_by_result": {
+          "loss": {
+            "game_sides": 730,
+            "correlation": 0.4517362931906755
+          },
+          "draw": {
+            "game_sides": 540,
+            "correlation": 0.46029793480764747
+          },
+          "win": {
+            "game_sides": 730,
+            "correlation": 0.44915394898380323
+          }
+        }
+      }
+    }
+  },
+  {
+    "epoch": 7,
+    "started": "2026-12-12T21:41:00+08:00",
+    "finished": "2026-12-12T21:41:08+08:00",
+    "wall_seconds": 7.727,
+    "order_sha256": "482c95467d9c6154cbf529718347204981793d742a7222fcdc81bae512ce455b",
+    "train": {
+      "positions": 1562641,
+      "batches": 6105,
+      "total_loss": 0.5555973280514593,
+      "constant_total_loss": 0.5826425589322615,
+      "value_bce": 0.6430206509611563,
+      "value_constant_bce": 0.6931426303504806,
+      "style_bce": 0.4973150826804631,
+      "style_stm_bce": 0.49727774458287305,
+      "style_opp_bce": 0.49735242077805314,
+      "style_constant_bce": 0.5089758446534487,
+      "mean_target_value": 0.4984916561129524,
+      "mean_target_style_stm": 0.20624896401146053,
+      "mean_target_style_opp": 0.20629587908934047
+    },
+    "validation": {
+      "positions": 87727,
+      "batches": 343,
+      "total_loss": 0.5800491985724433,
+      "constant_total_loss": 0.5774665494966191,
+      "value_bce": 0.7132249622370137,
+      "value_constant_bce": 0.6931421023320058,
+      "style_bce": 0.49126533017374213,
+      "style_stm_bce": 0.4912468643469055,
+      "style_opp_bce": 0.49128379600057875,
+      "style_constant_bce": 0.5003495142730281,
+      "mean_target_value": 0.49840414011649775,
+      "mean_target_style_stm": 0.19985820916526595,
+      "mean_target_style_opp": 0.1998835773753894,
+      "mean_pred_value": 0.433854482435352,
+      "value_brier": 0.19002609964329845,
+      "mean_pred_style_stm": 0.20379319538853946,
+      "mean_pred_style_opp": 0.20337940488130268,
+      "style_rmse": 0.17970278920577884,
+      "style_agreement": {
+        "game_sides": 2000,
+        "overall_style_correlation": 0.47032546690705246,
+        "centered_within_outcome_correlation": 0.4678879392211658,
+        "grouped_by_result": {
+          "loss": {
+            "game_sides": 730,
+            "correlation": 0.4668380011417834
+          },
+          "draw": {
+            "game_sides": 540,
+            "correlation": 0.47385207338110147
+          },
+          "win": {
+            "game_sides": 730,
+            "correlation": 0.46459519655456577
+          }
+        }
+      }
+    }
+  },
+  {
+    "epoch": 8,
+    "started": "2026-12-12T21:41:08+08:00",
+    "finished": "2026-12-12T21:41:16+08:00",
+    "wall_seconds": 7.73,
+    "order_sha256": "e0fc8b0ce37f91a55d893a5c000c3cbc9e1a32874839b69ad13d3f2c7aa91da7",
+    "train": {
+      "positions": 1562641,
+      "batches": 6105,
+      "total_loss": 0.5458883290204808,
+      "constant_total_loss": 0.5826425589322615,
+      "value_bce": 0.6210181617642052,
+      "value_constant_bce": 0.6931426303504806,
+      "style_bce": 0.49580174638288854,
+      "style_stm_bce": 0.49576461994479865,
+      "style_opp_bce": 0.49583887282097844,
+      "style_constant_bce": 0.5089758446534487,
+      "mean_target_value": 0.4984916561129524,
+      "mean_target_style_stm": 0.20624896401146053,
+      "mean_target_style_opp": 0.20629587908934047
+    },
+    "validation": {
+      "positions": 87727,
+      "batches": 343,
+      "total_loss": 0.5757938958633556,
+      "constant_total_loss": 0.5774665494966191,
+      "value_bce": 0.7028666836195975,
+      "value_constant_bce": 0.6931421023320058,
+      "style_bce": 0.4910786761013224,
+      "style_stm_bce": 0.49104908042058837,
+      "style_opp_bce": 0.49110827178205635,
+      "style_constant_bce": 0.5003495142730281,
+      "mean_target_value": 0.49840414011649775,
+      "mean_target_style_stm": 0.19985820916526595,
+      "mean_target_style_opp": 0.1998835773753894,
+      "mean_pred_value": 0.5081995924297797,
+      "value_brier": 0.18505129006674534,
+      "mean_pred_style_stm": 0.20270807529703277,
+      "mean_pred_style_opp": 0.20259446620041593,
+      "style_rmse": 0.1794792715715618,
+      "style_agreement": {
+        "game_sides": 2000,
+        "overall_style_correlation": 0.48357153098361,
+        "centered_within_outcome_correlation": 0.4801972160591637,
+        "grouped_by_result": {
+          "loss": {
+            "game_sides": 730,
+            "correlation": 0.4776602398641395
+          },
+          "draw": {
+            "game_sides": 540,
+            "correlation": 0.4898452457223958
+          },
+          "win": {
+            "game_sides": 730,
+            "correlation": 0.47559691266614795
+          }
+        }
+      }
+    }
+  }
+]

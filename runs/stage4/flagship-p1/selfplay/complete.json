@@ -1,0 +1,128 @@
+{
+  "finished": "2026-12-12T21:55:56+08:00",
+  "prompt": "White creates immediate tactical threats with quiet moves while Black reinforces attacked pieces defensively.",
+  "target_axes": "white:4b_immediate_tactical_threat,black:4a_defensive_consolidation",
+  "depths": {
+    "play": 2,
+    "teacher": 3,
+    "self": 3
+  },
+  "style_weights": {
+    "play": 0.5,
+    "teacher": 0.6
+  },
+  "positions_per_round": 2400,
+  "anchor_ratio": 0.15,
+  "baseline_val_vs_neutral": {
+    "split": "validation",
+    "games": 40,
+    "wins": 3,
+    "draws": 31,
+    "losses": 6,
+    "score_rate": 0.4625,
+    "a_white_score": 0.425,
+    "a_black_score": 0.5,
+    "elo_diff_vs_b": -26.1,
+    "avg_played_plies": 55.2,
+    "terminations": {
+      "checkmate": 9,
+      "stalemate": 1,
+      "threefold_repetition": 30
+    },
+    "wall_seconds": 2.89,
+    "target_axes": [
+      "white:4b_immediate_tactical_threat",
+      "black:4a_defensive_consolidation"
+    ],
+    "a_target_style_score": 0.08561,
+    "b_target_style_score": 0.06651,
+    "target_style_delta": 0.01911
+  },
+  "phase2_selected_round": 2,
+  "phase2_val_match": {
+    "split": "validation",
+    "games": 40,
+    "wins": 7,
+    "draws": 30,
+    "losses": 3,
+    "score_rate": 0.55,
+    "a_white_score": 0.475,
+    "a_black_score": 0.625,
+    "elo_diff_vs_b": 34.9,
+    "avg_played_plies": 59.6,
+    "terminations": {
+      "checkmate": 10,
+      "insufficient_material": 3,
+      "threefold_repetition": 27
+    },
+    "wall_seconds": 3.7,
+    "target_axes": [
+      "white:4b_immediate_tactical_threat",
+      "black:4a_defensive_consolidation"
+    ],
+    "a_target_style_score": 0.07138,
+    "b_target_style_score": 0.08244,
+    "target_style_delta": -0.01106,
+    "a_mece_summary": {
+      "white": {
+        "branch_checking": 0.21905,
+        "branch_capture": 0.13651,
+        "branch_quiet": 0.57619,
+        "4a_defensive_consolidation": 0.10952,
+        "4b_immediate_tactical_threat": 0.0381
+      },
+      "black": {
+        "branch_checking": 0.17383,
+        "branch_capture": 0.14579,
+        "branch_quiet": 0.58879,
+        "4a_defensive_consolidation": 0.10467,
+        "4b_immediate_tactical_threat": 0.05234
+      }
+    }
+  },
+  "phase2_checkpoint_sha256": "a61e048c4c95012b29429a21a5f4303aee485e62c773967d5aa245e2e22a9d7b",
+  "phase3_selected_round": 2,
+  "phase3_val_match": {
+    "split": "validation",
+    "games": 40,
+    "wins": 4,
+    "draws": 33,
+    "losses": 3,
+    "score_rate": 0.5125,
+    "a_white_score": 0.45,
+    "a_black_score": 0.575,
+    "elo_diff_vs_b": 8.7,
+    "avg_played_plies": 59.6,
+    "terminations": {
+      "checkmate": 7,
+      "stalemate": 2,
+      "threefold_repetition": 31
+    },
+    "wall_seconds": 3.64,
+    "target_axes": [
+      "white:4b_immediate_tactical_threat",
+      "black:4a_defensive_consolidation"
+    ],
+    "a_target_style_score": 0.08501,
+    "b_target_style_score": 0.08912,
+    "target_style_delta": -0.00411,
+    "a_mece_summary": {
+      "white": {
+        "branch_checking": 0.2,
+        "branch_capture": 0.15798,
+        "branch_quiet": 0.5479,
+        "4a_defensive_consolidation": 0.1042,
+        "4b_immediate_tactical_threat": 0.0437
+      },
+      "black": {
+        "branch_checking": 0.17895,
+        "branch_capture": 0.15439,
+        "branch_quiet": 0.58596,
+        "4a_defensive_consolidation": 0.12632,
+        "4b_immediate_tactical_threat": 0.0386
+      }
+    }
+  },
+  "phase3_checkpoint_sha256": "5dcf1cb9b88a652f2916f763a0838eb0d7f7fa01d2aa3c486ca0307b33249c60",
+  "wall_seconds": 386.27
+}

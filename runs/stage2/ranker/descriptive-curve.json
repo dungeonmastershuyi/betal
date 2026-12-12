@@ -1,0 +1,488 @@
+[
+  {
+    "step": 100,
+    "train_kl": 1.1663072258234024,
+    "val": {
+      "single": {
+        "count": 68,
+        "mean_lift": 0.06285000406205654,
+        "above_catalogue": 45,
+        "literal_color_swap": {
+          "unique_pairs": 34,
+          "mean_paired_margin": -0.00025700241359813576,
+          "positive_pairs": 18
+        }
+      },
+      "compound": {
+        "count": 68,
+        "mean_lift": 0.03944216471384553,
+        "above_catalogue": 41,
+        "literal_color_swap": {
+          "unique_pairs": 34,
+          "mean_paired_margin": -0.0005714854861948612,
+          "positive_pairs": 17
+        }
+      },
+      "balanced_mean_lift": 0.05114608438795104
+    }
+  },
+  {
+    "step": 200,
+    "train_kl": 0.9071940696239471,
+    "val": {
+      "single": {
+        "count": 68,
+        "mean_lift": 0.07891412408036344,
+        "above_catalogue": 45,
+        "literal_color_swap": {
+          "unique_pairs": 34,
+          "mean_paired_margin": -0.0027354409219911115,
+          "positive_pairs": 13
+        }
+      },
+      "compound": {
+        "count": 68,
+        "mean_lift": 0.050736691145335924,
+        "above_catalogue": 40,
+        "literal_color_swap": {
+          "unique_pairs": 34,
+          "mean_paired_margin": -0.0005016469961393502,
+          "positive_pairs": 13
+        }
+      },
+      "balanced_mean_lift": 0.06482540761284969
+    }
+  },
+  {
+    "step": 300,
+    "train_kl": 0.8478402036428452,
+    "val": {
+      "single": {
+        "count": 68,
+        "mean_lift": 0.1415954153327381,
+        "above_catalogue": 54,
+        "literal_color_swap": {
+          "unique_pairs": 34,
+          "mean_paired_margin": 0.0035510623293863747,
+          "positive_pairs": 23
+        }
+      },
+      "compound": {
+        "count": 68,
+        "mean_lift": 0.1212296757627936,
+        "above_catalogue": 57,
+        "literal_color_swap": {
+          "unique_pairs": 34,
+          "mean_paired_margin": 0.0023117982850903098,
+          "positive_pairs": 22
+        }
+      },
+      "balanced_mean_lift": 0.13141254554776585
+    }
+  },
+  {
+    "step": 400,
+    "train_kl": 0.7634541928768158,
+    "val": {
+      "single": {
+        "count": 68,
+        "mean_lift": 0.1861227319082793,
+        "above_catalogue": 55,
+        "literal_color_swap": {
+          "unique_pairs": 34,
+          "mean_paired_margin": -0.0037940329502281897,
+          "positive_pairs": 15
+        }
+      },
+      "compound": {
+        "count": 68,
+        "mean_lift": 0.14972590162035296,
+        "above_catalogue": 57,
+        "literal_color_swap": {
+          "unique_pairs": 34,
+          "mean_paired_margin": 0.0020409778551445067,
+          "positive_pairs": 19
+        }
+      },
+      "balanced_mean_lift": 0.16792431676431613
+    }
+  },
+  {
+    "step": 500,
+    "train_kl": 0.7006792038679123,
+    "val": {
+      "single": {
+        "count": 68,
+        "mean_lift": 0.19709509633043232,
+        "above_catalogue": 58,
+        "literal_color_swap": {
+          "unique_pairs": 34,
+          "mean_paired_margin": -0.0005814492127255482,
+          "positive_pairs": 18
+        }
+      },
+      "compound": {
+        "count": 68,
+        "mean_lift": 0.16318966075778008,
+        "above_catalogue": 59,
+        "literal_color_swap": {
+          "unique_pairs": 34,
+          "mean_paired_margin": 0.001990279330022852,
+          "positive_pairs": 18
+        }
+      },
+      "balanced_mean_lift": 0.1801423785441062
+    }
+  },
+  {
+    "step": 600,
+    "train_kl": 0.660235305428505,
+    "val": {
+      "single": {
+        "count": 68,
+        "mean_lift": 0.21622566878795624,
+        "above_catalogue": 61,
+        "literal_color_swap": {
+          "unique_pairs": 34,
+          "mean_paired_margin": 0.0005421063371399856,
+          "positive_pairs": 18
+        }
+      },
+      "compound": {
+        "count": 68,
+        "mean_lift": 0.1796970893354977,
+        "above_catalogue": 60,
+        "literal_color_swap": {
+          "unique_pairs": 34,
+          "mean_paired_margin": 0.000494881253603928,
+          "positive_pairs": 20
+        }
+      },
+      "balanced_mean_lift": 0.19796137906172695
+    }
+  },
+  {
+    "step": 700,
+    "train_kl": 0.6235729634761811,
+    "val": {
+      "single": {
+        "count": 68,
+        "mean_lift": 0.2228716866058462,
+        "above_catalogue": 59,
+        "literal_color_swap": {
+          "unique_pairs": 34,
+          "mean_paired_margin": 0.002102327094796826,
+          "positive_pairs": 19
+        }
+      },
+      "compound": {
+        "count": 68,
+        "mean_lift": 0.19503287204048214,
+        "above_catalogue": 58,
+        "literal_color_swap": {
+          "unique_pairs": 34,
+          "mean_paired_margin": 0.0013093935383093433,
+          "positive_pairs": 16
+        }
+      },
+      "balanced_mean_lift": 0.20895227932316418
+    }
+  },
+  {
+    "step": 800,
+    "train_kl": 0.5971721678972244,
+    "val": {
+      "single": {
+        "count": 68,
+        "mean_lift": 0.225268897764823,
+        "above_catalogue": 61,
+        "literal_color_swap": {
+          "unique_pairs": 34,
+          "mean_paired_margin": 0.0007273716302520103,
+          "positive_pairs": 18
+        }
+      },
+      "compound": {
+        "count": 68,
+        "mean_lift": 0.19048920996925411,
+        "above_catalogue": 60,
+        "literal_color_swap": {
+          "unique_pairs": 34,
+          "mean_paired_margin": 0.0010011328533223336,
+          "positive_pairs": 18
+        }
+      },
+      "balanced_mean_lift": 0.20787905386703856
+    }
+  },
+  {
+    "step": 900,
+    "train_kl": 0.5730565032362938,
+    "val": {
+      "single": {
+        "count": 68,
+        "mean_lift": 0.22806930257117047,
+        "above_catalogue": 60,
+        "literal_color_swap": {
+          "unique_pairs": 34,
+          "mean_paired_margin": -0.002193440917728688,
+          "positive_pairs": 14
+        }
+      },
+      "compound": {
+        "count": 68,
+        "mean_lift": 0.1898416129543501,
+        "above_catalogue": 62,
+        "literal_color_swap": {
+          "unique_pairs": 34,
+          "mean_paired_margin": 0.00442220208574059,
+          "positive_pairs": 20
+        }
+      },
+      "balanced_mean_lift": 0.20895545776276028
+    }
+  },
+  {
+    "step": 1000,
+    "train_kl": 0.5509486544132233,
+    "val": {
+      "single": {
+        "count": 68,
+        "mean_lift": 0.248832230182255,
+        "above_catalogue": 62,
+        "literal_color_swap": {
+          "unique_pairs": 34,
+          "mean_paired_margin": -5.29372354161323e-06,
+          "positive_pairs": 15
+        }
+      },
+      "compound": {
+        "count": 68,
+        "mean_lift": 0.2041403258986333,
+        "above_catalogue": 61,
+        "literal_color_swap": {
+          "unique_pairs": 34,
+          "mean_paired_margin": -4.892968332997578e-05,
+          "positive_pairs": 15
+        }
+      },
+      "balanced_mean_lift": 0.22648627804044413
+    }
+  },
+  {
+    "step": 1100,
+    "train_kl": 0.5360636198520661,
+    "val": {
+      "single": {
+        "count": 68,
+        "mean_lift": 0.23869087678544662,
+        "above_catalogue": 63,
+        "literal_color_swap": {
+          "unique_pairs": 34,
+          "mean_paired_margin": 0.0013019078559249036,
+          "positive_pairs": 20
+        }
+      },
+      "compound": {
+        "count": 68,
+        "mean_lift": 0.20897583553896232,
+        "above_catalogue": 59,
+        "literal_color_swap": {
+          "unique_pairs": 34,
+          "mean_paired_margin": 0.0009597204499347272,
+          "positive_pairs": 19
+        }
+      },
+      "balanced_mean_lift": 0.22383335616220446
+    }
+  },
+  {
+    "step": 1200,
+    "train_kl": 0.5207654935121536,
+    "val": {
+      "single": {
+        "count": 68,
+        "mean_lift": 0.24834545482607448,
+        "above_catalogue": 62,
+        "literal_color_swap": {
+          "unique_pairs": 34,
+          "mean_paired_margin": 0.0017520919919822037,
+          "positive_pairs": 20
+        }
+      },
+      "compound": {
+        "count": 68,
+        "mean_lift": 0.21463669705040314,
+        "above_catalogue": 65,
+        "literal_color_swap": {
+          "unique_pairs": 34,
+          "mean_paired_margin": 0.0018733604109216044,
+          "positive_pairs": 21
+        }
+      },
+      "balanced_mean_lift": 0.2314910759382388
+    }
+  },
+  {
+    "step": 1300,
+    "train_kl": 0.5072404599189758,
+    "val": {
+      "single": {
+        "count": 68,
+        "mean_lift": 0.251835600418203,
+        "above_catalogue": 63,
+        "literal_color_swap": {
+          "unique_pairs": 34,
+          "mean_paired_margin": -0.0003679931911218613,
+          "positive_pairs": 17
+        }
+      },
+      "compound": {
+        "count": 68,
+        "mean_lift": 0.21445223710992756,
+        "above_catalogue": 65,
+        "literal_color_swap": {
+          "unique_pairs": 34,
+          "mean_paired_margin": 0.00033479021572822924,
+          "positive_pairs": 15
+        }
+      },
+      "balanced_mean_lift": 0.2331439187640653
+    }
+  },
+  {
+    "step": 1400,
+    "train_kl": 0.49871789902448654,
+    "val": {
+      "single": {
+        "count": 68,
+        "mean_lift": 0.24874208297799616,
+        "above_catalogue": 60,
+        "literal_color_swap": {
+          "unique_pairs": 34,
+          "mean_paired_margin": 0.0024403272194938514,
+          "positive_pairs": 20
+        }
+      },
+      "compound": {
+        "count": 68,
+        "mean_lift": 0.2117210234351018,
+        "above_catalogue": 65,
+        "literal_color_swap": {
+          "unique_pairs": 34,
+          "mean_paired_margin": -0.0012374379353679936,
+          "positive_pairs": 16
+        }
+      },
+      "balanced_mean_lift": 0.23023155320654898
+    }
+  },
+  {
+    "step": 1500,
+    "train_kl": 0.4912233531475067,
+    "val": {
+      "single": {
+        "count": 68,
+        "mean_lift": 0.26052288491936293,
+        "above_catalogue": 61,
+        "literal_color_swap": {
+          "unique_pairs": 34,
+          "mean_paired_margin": -0.0006431033441057319,
+          "positive_pairs": 16
+        }
+      },
+      "compound": {
+        "count": 68,
+        "mean_lift": 0.23116997037740314,
+        "above_catalogue": 66,
+        "literal_color_swap": {
+          "unique_pairs": 34,
+          "mean_paired_margin": 0.0003147237636285889,
+          "positive_pairs": 14
+        }
+      },
+      "balanced_mean_lift": 0.24584642764838305
+    }
+  },
+  {
+    "step": 1600,
+    "train_kl": 0.48121427893638613,
+    "val": {
+      "single": {
+        "count": 68,
+        "mean_lift": 0.2469200759249575,
+        "above_catalogue": 59,
+        "literal_color_swap": {
+          "unique_pairs": 34,
+          "mean_paired_margin": 0.0005792177052011111,
+          "positive_pairs": 17
+        }
+      },
+      "compound": {
+        "count": 68,
+        "mean_lift": 0.2115657831377843,
+        "above_catalogue": 62,
+        "literal_color_swap": {
+          "unique_pairs": 34,
+          "mean_paired_margin": 0.0019075212472564411,
+          "positive_pairs": 15
+        }
+      },
+      "balanced_mean_lift": 0.22924292953137088
+    }
+  },
+  {
+    "step": 1700,
+    "train_kl": 0.472601432800293,
+    "val": {
+      "single": {
+        "count": 68,
+        "mean_lift": 0.2551555379348643,
+        "above_catalogue": 62,
+        "literal_color_swap": {
+          "unique_pairs": 34,
+          "mean_paired_margin": -0.0006237048745627844,
+          "positive_pairs": 13
+        }
+      },
+      "compound": {
+        "count": 68,
+        "mean_lift": 0.21816707249073422,
+        "above_catalogue": 62,
+        "literal_color_swap": {
+          "unique_pairs": 34,
+          "mean_paired_margin": -0.0018363454555048305,
+          "positive_pairs": 14
+        }
+      },
+      "balanced_mean_lift": 0.23666130521279927
+    }
+  },
+  {
+    "step": 1800,
+    "train_kl": 0.4629207614064217,
+    "val": {
+      "single": {
+        "count": 68,
+        "mean_lift": 0.24568545905982747,
+        "above_catalogue": 59,
+        "literal_color_swap": {
+          "unique_pairs": 34,
+          "mean_paired_margin": -0.00041874275655787,
+          "positive_pairs": 17
+        }
+      },
+      "compound": {
+        "count": 68,
+        "mean_lift": 0.20019358024001122,
+        "above_catalogue": 60,
+        "literal_color_swap": {
+          "unique_pairs": 34,
+          "mean_paired_margin": -0.0006265412020558655,
+          "positive_pairs": 14
+        }
+      },
+      "balanced_mean_lift": 0.22293951964991934
+    }
+  }
+]

@@ -1,0 +1,16 @@
+name: betal
+channels:
+  - conda-forge
+  - defaults
+dependencies:
+  - python=3.13
+  - numpy>=2.0
+  - scipy>=1.14
+  - matplotlib>=3.9
+  - pip
+  - pip:
+      - torch>=2.5
+      - transformers>=4.48
+      - python-chess>=1.11
+      - safetensors>=0.4
+      - accelerate>=1.0

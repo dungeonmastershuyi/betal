@@ -1,0 +1,318 @@
+[
+  {
+    "phase": 2,
+    "round": 1,
+    "cumulative_epochs": 2,
+    "targets": "v: 0.5*teacher + 0.5*outcome | s: teacher",
+    "selfplay": {
+      "games_played": 81,
+      "raw_positions": 5092,
+      "raw_phase_counts": {
+        "opening": 370,
+        "middlegame": 1507,
+        "endgame": 3215
+      },
+      "sampled_positions": 2400,
+      "unique_graded_fens": 1672,
+      "play_seconds": 4.93,
+      "grade_seconds": 24.05
+    },
+    "train_epochs": [
+      {
+        "total_positions": 2824,
+        "selfplay_positions": 2400,
+        "anchor_positions": 424,
+        "total_loss": 0.634155,
+        "value_bce": 0.688826,
+        "style_bce": 0.579483
+      },
+      {
+        "total_positions": 2824,
+        "selfplay_positions": 2400,
+        "anchor_positions": 424,
+        "total_loss": 0.631354,
+        "value_bce": 0.685492,
+        "style_bce": 0.577217
+      }
+    ],
+    "validation_match": {
+      "split": "validation",
+      "games": 40,
+      "wins": 2,
+      "draws": 37,
+      "losses": 1,
+      "score_rate": 0.5125,
+      "a_white_score": 0.475,
+      "a_black_score": 0.55,
+      "elo_diff_vs_b": 8.7,
+      "avg_played_plies": 58.9,
+      "terminations": {
+        "checkmate": 3,
+        "threefold_repetition": 37
+      },
+      "wall_seconds": 3.64,
+      "target_axes": [
+        "white:4b_immediate_tactical_threat",
+        "black:4a_defensive_consolidation"
+      ],
+      "a_target_style_score": 0.06432,
+      "b_target_style_score": 0.09812,
+      "target_style_delta": -0.03381,
+      "a_mece_summary": {
+        "white": {
+          "branch_checking": 0.19714,
+          "branch_capture": 0.13831,
+          "branch_quiet": 0.57393,
+          "4a_defensive_consolidation": 0.10175,
+          "4b_immediate_tactical_threat": 0.0461
+        },
+        "black": {
+          "branch_checking": 0.1881,
+          "branch_capture": 0.14203,
+          "branch_quiet": 0.57198,
+          "4a_defensive_consolidation": 0.08253,
+          "4b_immediate_tactical_threat": 0.04223
+        }
+      }
+    },
+    "checkpoint": "dec12run/runs/stage4/flagship-p1/selfplay/phase2/round-01.pt"
+  },
+  {
+    "phase": 2,
+    "round": 2,
+    "cumulative_epochs": 4,
+    "targets": "v: 0.5*teacher + 0.5*outcome | s: teacher",
+    "selfplay": {
+      "games_played": 81,
+      "raw_positions": 4174,
+      "raw_phase_counts": {
+        "opening": 352,
+        "middlegame": 1217,
+        "endgame": 2605
+      },
+      "sampled_positions": 2400,
+      "unique_graded_fens": 1660,
+      "play_seconds": 4.49,
+      "grade_seconds": 23.93
+    },
+    "train_epochs": [
+      {
+        "total_positions": 2824,
+        "selfplay_positions": 2400,
+        "anchor_positions": 424,
+        "total_loss": 0.624232,
+        "value_bce": 0.673087,
+        "style_bce": 0.575377
+      },
+      {
+        "total_positions": 2824,
+        "selfplay_positions": 2400,
+        "anchor_positions": 424,
+        "total_loss": 0.621755,
+        "value_bce": 0.670272,
+        "style_bce": 0.573238
+      }
+    ],
+    "validation_match": {
+      "split": "validation",
+      "games": 40,
+      "wins": 7,
+      "draws": 30,
+      "losses": 3,
+      "score_rate": 0.55,
+      "a_white_score": 0.475,
+      "a_black_score": 0.625,
+      "elo_diff_vs_b": 34.9,
+      "avg_played_plies": 59.6,
+      "terminations": {
+        "checkmate": 10,
+        "insufficient_material": 3,
+        "threefold_repetition": 27
+      },
+      "wall_seconds": 3.7,
+      "target_axes": [
+        "white:4b_immediate_tactical_threat",
+        "black:4a_defensive_consolidation"
+      ],
+      "a_target_style_score": 0.07138,
+      "b_target_style_score": 0.08244,
+      "target_style_delta": -0.01106,
+      "a_mece_summary": {
+        "white": {
+          "branch_checking": 0.21905,
+          "branch_capture": 0.13651,
+          "branch_quiet": 0.57619,
+          "4a_defensive_consolidation": 0.10952,
+          "4b_immediate_tactical_threat": 0.0381
+        },
+        "black": {
+          "branch_checking": 0.17383,
+          "branch_capture": 0.14579,
+          "branch_quiet": 0.58879,
+          "4a_defensive_consolidation": 0.10467,
+          "4b_immediate_tactical_threat": 0.05234
+        }
+      }
+    },
+    "checkpoint": "dec12run/runs/stage4/flagship-p1/selfplay/phase2/round-02.pt"
+  },
+  {
+    "phase": 2,
+    "round": 3,
+    "cumulative_epochs": 6,
+    "targets": "v: 0.5*teacher + 0.5*outcome | s: teacher",
+    "selfplay": {
+      "games_played": 81,
+      "raw_positions": 4934,
+      "raw_phase_counts": {
+        "opening": 381,
+        "middlegame": 1310,
+        "endgame": 3243
+      },
+      "sampled_positions": 2400,
+      "unique_graded_fens": 1678,
+      "play_seconds": 4.94,
+      "grade_seconds": 23.29
+    },
+    "train_epochs": [
+      {
+        "total_positions": 2824,
+        "selfplay_positions": 2400,
+        "anchor_positions": 424,
+        "total_loss": 0.631311,
+        "value_bce": 0.687826,
+        "style_bce": 0.574795
+      },
+      {
+        "total_positions": 2824,
+        "selfplay_positions": 2400,
+        "anchor_positions": 424,
+        "total_loss": 0.632064,
+        "value_bce": 0.688432,
+        "style_bce": 0.575696
+      }
+    ],
+    "validation_match": {
+      "split": "validation",
+      "games": 40,
+      "wins": 5,
+      "draws": 32,
+      "losses": 3,
+      "score_rate": 0.525,
+      "a_white_score": 0.5,
+      "a_black_score": 0.55,
+      "elo_diff_vs_b": 17.4,
+      "avg_played_plies": 58.4,
+      "terminations": {
+        "checkmate": 8,
+        "insufficient_material": 1,
+        "stalemate": 2,
+        "threefold_repetition": 29
+      },
+      "wall_seconds": 3.6,
+      "target_axes": [
+        "white:4b_immediate_tactical_threat",
+        "black:4a_defensive_consolidation"
+      ],
+      "a_target_style_score": 0.07767,
+      "b_target_style_score": 0.08089,
+      "target_style_delta": -0.00322,
+      "a_mece_summary": {
+        "white": {
+          "branch_checking": 0.20355,
+          "branch_capture": 0.14378,
+          "branch_quiet": 0.5622,
+          "4a_defensive_consolidation": 0.10501,
+          "4b_immediate_tactical_threat": 0.0517
+        },
+        "black": {
+          "branch_checking": 0.17658,
+          "branch_capture": 0.13628,
+          "branch_quiet": 0.5739,
+          "4a_defensive_consolidation": 0.10365,
+          "4b_immediate_tactical_threat": 0.06142
+        }
+      }
+    },
+    "checkpoint": "dec12run/runs/stage4/flagship-p1/selfplay/phase2/round-03.pt"
+  },
+  {
+    "phase": 2,
+    "round": 4,
+    "cumulative_epochs": 8,
+    "targets": "v: 0.5*teacher + 0.5*outcome | s: teacher",
+    "selfplay": {
+      "games_played": 81,
+      "raw_positions": 4810,
+      "raw_phase_counts": {
+        "opening": 333,
+        "middlegame": 1230,
+        "endgame": 3247
+      },
+      "sampled_positions": 2400,
+      "unique_graded_fens": 1647,
+      "play_seconds": 4.62,
+      "grade_seconds": 22.53
+    },
+    "train_epochs": [
+      {
+        "total_positions": 2824,
+        "selfplay_positions": 2400,
+        "anchor_positions": 424,
+        "total_loss": 0.629214,
+        "value_bce": 0.681851,
+        "style_bce": 0.576576
+      },
+      {
+        "total_positions": 2824,
+        "selfplay_positions": 2400,
+        "anchor_positions": 424,
+        "total_loss": 0.627593,
+        "value_bce": 0.678253,
+        "style_bce": 0.576932
+      }
+    ],
+    "validation_match": {
+      "split": "validation",
+      "games": 40,
+      "wins": 3,
+      "draws": 35,
+      "losses": 2,
+      "score_rate": 0.5125,
+      "a_white_score": 0.45,
+      "a_black_score": 0.575,
+      "elo_diff_vs_b": 8.7,
+      "avg_played_plies": 56.5,
+      "terminations": {
+        "checkmate": 5,
+        "stalemate": 1,
+        "threefold_repetition": 34
+      },
+      "wall_seconds": 3.65,
+      "target_axes": [
+        "white:4b_immediate_tactical_threat",
+        "black:4a_defensive_consolidation"
+      ],
+      "a_target_style_score": 0.08234,
+      "b_target_style_score": 0.10108,
+      "target_style_delta": -0.01874,
+      "a_mece_summary": {
+        "white": {
+          "branch_checking": 0.22222,
+          "branch_capture": 0.13333,
+          "branch_quiet": 0.56296,
+          "4a_defensive_consolidation": 0.09444,
+          "4b_immediate_tactical_threat": 0.03519
+        },
+        "black": {
+          "branch_checking": 0.15288,
+          "branch_capture": 0.14209,
+          "branch_quiet": 0.60971,
+          "4a_defensive_consolidation": 0.1295,
+          "4b_immediate_tactical_threat": 0.05576
+        }
+      }
+    },
+    "checkpoint": "dec12run/runs/stage4/flagship-p1/selfplay/phase2/round-04.pt"
+  }
+]

@@ -1,0 +1,23 @@
+{
+  "architecture": "frozen-bert256-selfattn128x2-single-mha-query-20000-mece-v1",
+  "evaluator_version": "betal-mece-v1",
+  "supervision": "direct-per-game-shrunk-mece-percentiles",
+  "seed": 20261212,
+  "device": "mps",
+  "encoder": "dec12run/runs/stage2/encoder/checkpoint",
+  "encoder_sha256": {
+    "weights": "d9858a831100a6a3c50dc3cc812138d340f41234fac43b7303bbc961de5b9fd8",
+    "vocab": "07eced375cec144d27c900241f3e339478dec958f92fddbc551f295c992038a3",
+    "config": "bd7129470d6eb3453578ed0de41f9915aa88df006426e8c849e9318067078487"
+  },
+  "mece_cache_sha256": "2d5b34cbeed1769c50db4a7817d5006d472d77d1ac0838819b49a57f4f8bffa6",
+  "prompts_sha256": "b61eb2def7ebd78293734f7c99543ec26f075392fa0ec3277830a1300af20dab",
+  "profiles_sha256": "db77255fdb7ae006242d4d8b3373392b612ee8382b4f3e1147e3ba7e29b8b0b1",
+  "epochs": 12,
+  "style_steps": 1800,
+  "name_steps": 900,
+  "interval": 100,
+  "temperature": 0.65,
+  "prior_choices": 10.0,
+  "prior_recapture": 3.0
+}

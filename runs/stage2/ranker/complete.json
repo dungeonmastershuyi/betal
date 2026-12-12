@@ -1,0 +1,52 @@
+{
+  "checkpoint_sha256": "90586b58ddfe60c6328326cd05e1529cbece870132e7f92bd937692b7e7045ce",
+  "wall_seconds": 255.24,
+  "validation_best_lift": 0.24584642764838305,
+  "heldout_test_ranker": {
+    "single": {
+      "count": 68,
+      "mean_lift": 0.23911871607689297,
+      "above_catalogue": 59,
+      "literal_color_swap": {
+        "unique_pairs": 34,
+        "mean_paired_margin": 0.001959948209439651,
+        "positive_pairs": 20
+      }
+    },
+    "compound": {
+      "count": 68,
+      "mean_lift": 0.13927370550877907,
+      "above_catalogue": 55,
+      "literal_color_swap": {
+        "unique_pairs": 34,
+        "mean_paired_margin": -0.0006594005184631576,
+        "positive_pairs": 14
+      }
+    },
+    "balanced_mean_lift": 0.18919621079283602
+  },
+  "heldout_test_lexical": {
+    "single": {
+      "count": 68,
+      "mean_lift": 0.26253616776974764,
+      "above_catalogue": 49,
+      "literal_color_swap": {
+        "unique_pairs": 34,
+        "mean_paired_margin": 0.1702861941260327,
+        "positive_pairs": 21
+      }
+    },
+    "compound": {
+      "count": 68,
+      "mean_lift": 0.04343583295121789,
+      "above_catalogue": 42,
+      "literal_color_swap": {
+        "unique_pairs": 34,
+        "mean_paired_margin": 0.01829068729399724,
+        "positive_pairs": 20
+      }
+    },
+    "balanced_mean_lift": 0.15298600036048277
+  },
+  "ranker_minus_lexical_lift": 0.03621021043235326
+}

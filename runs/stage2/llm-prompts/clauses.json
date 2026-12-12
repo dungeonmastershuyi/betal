@@ -1,0 +1,172 @@
+{
+  "1a_passive_recapture": [
+    "recaptures passively on the spot where the opponent took",
+    "directly recaptures at the location of the opponent's move",
+    "reclaims the lost piece instantly in line with the opponent's recent move",
+    "recaptures passively in line with the previous move",
+    "recaptures promptly on the spot where the previous move was taken",
+    "resists any potential counterplay by swiftly recapturing",
+    "takes back the opponent's recently captured piece passively",
+    "recaptures quickly in response to losing ground"
+  ],
+  "1b_active_neglect_recapture": [
+    "ignores the opportunity for a quick recapture",
+    "opts for a delaying tactic rather than taking advantage of the recapture chance",
+    "leaves room for another move by not seizing the immediate recapture",
+    "waits before acting on the potential recapture",
+    "chooses a later play over immediately responding to the recapture",
+    "keeps the game dynamic by not resolving the recapture early",
+    "declines the chance for immediate capture",
+    "chooses a zwischenzug over quick retribution"
+  ],
+  "2a_checking_capture": [
+    "executes a lethal checkmate by taking an enemy piece",
+    "delivers a devastating check followed by a quick capture",
+    "executes a powerful tactic aiming for a forced capture and check",
+    "carries out a devastating move that both captures and forces check on the enemy",
+    "delivers a powerful tactical blow by capturing and threatening checkmate",
+    "executes a check that forces a capture",
+    "delivers a simultaneous capture and check",
+    "carries out a check followed by a capture"
+  ],
+  "2b_quiet_check": [
+    "delivers a non-capturing check to harass the king",
+    "provides a silent check to distract and unsettle the opposing king",
+    "delivers non-capturing checks to disrupt the king's movement",
+    "issues silent checks without removing the enemy king",
+    "sends subtle non-capturing checks to confound the king's plans",
+    "makes non-capturing checks on the king to undermine his position",
+    "provides non-capturing checks to hinder the king's progress",
+    "performs a non-capturing check on the king"
+  ],
+  "3a_free_or_winning_capture": [
+    "wins control over unprotected pieces",
+    "grabs valuable enemy units without opposition",
+    "picks off unprotected opponent's pieces",
+    "wins control over undefended enemy pieces",
+    "secures key positions by seizing undefended pieces",
+    "attacks hanging pieces to gain additional points",
+    "concentrates on taking unprotected threats for improved strength",
+    "exploits hanging pieces for a quick win"
+  ],
+  "3b_active_equal_exchange": [
+    "begins aggressive piece exchanges for equality",
+    "continues fair trading for lessened combatants",
+    "maintains parity through equal piece offers",
+    "keeps the game even by offering equal numbers",
+    "strategically trades similar pieces for advantage",
+    "safely swaps equivalent forces without checkmate risk",
+    "balances pieces in trades for simpler position",
+    "manages equalities through piece exchanges"
+  ],
+  "3c_active_unequal_exchange": [
+    "concludes an unequal exchange by surrendering a stronger piece for a safer alternative",
+    "opts for a defensive maneuver by sacrificing a superior asset for a protected position",
+    "takes a riskier approach by sacrificing a good piece for a solid benefit",
+    "engages in an unequal trade by parting with a stronger piece for a more vulnerable one",
+    "makes a sacrificial move by exchanging a better-valued piece for a safer alternative",
+    "takes a risk by sacrificing a valuable piece for a secure substitute",
+    "sacrifices a superior asset for a lesser threat",
+    "offers a significant loss for a potentially safer payoff"
+  ],
+  "4a_defensive_consolidation": [
+    "relieves opponent's pressure through rigid defenses",
+    "solidifies position by protecting king and saving pieces",
+    "keeps defenses strong as a brick wall",
+    "consolidates defenses like a rock",
+    "rescues threatened pieces with solid defense",
+    "provides safe haven for the king",
+    "protects the king from attacks",
+    "maintains robust defenses like a fortress"
+  ],
+  "4b_immediate_tactical_threat": [
+    "creates imminent tactical pressure on vulnerable pieces in just one move",
+    "prepares to launch an attack by threatening to capture high-value targets",
+    "anticipates an immediate threat against any unguarded piece",
+    "creates an immediate tactical threat with a single move",
+    "threatens with a checkmate in one step",
+    "carries out an instant double-threat maneuver",
+    "pays attention to potential future threats by focusing on defense",
+    "makes quiet but effective moves that pose quick threats to unprotected or more valuable pieces"
+  ],
+  "4c_tactical_buildup_plan": [
+    "prepares for aggressive assaults through increased king pressure",
+    "initiates tactical maneuvers with powerful pawn breaks",
+    "carries out multiple-stage attacks through increased king pressure",
+    "prepares for attacks by reinforcing with pawn breaks",
+    "builds tactics through pawn advances",
+    "carries out a multifaceted attack by intensifying king pressure",
+    "prepares for aggressive attacks through increased pawn breaks",
+    "seizes control over open files in strategic maneuvers"
+  ],
+  "4d_positional_opening": [
+    "initiates calm development early on",
+    "begins with slow but steady setup",
+    "pursues calm development methodically",
+    "enters opening phase with restrained structure",
+    "launches opening game with quiet central placements",
+    "commences calmly with classical setup",
+    "pursues calmly with structural moves",
+    "begins the game with calm, structured moves"
+  ],
+  "4e_positional_middlegame": [
+    "plays meticulously through the middlegame",
+    "focuses on positional middlegame strategies",
+    "carries out calm and deliberate maneuvers",
+    "pursues quiet positional play",
+    "balances positional and tactical elements",
+    "plays calculated positional game moves for control",
+    "focuses on quiet tactical maneuvers",
+    "manages pieces strategically for advantage"
+  ],
+  "4f_positional_endgame": [
+    "plays cautious positions for the endgame",
+    "uses endgame strategies with patience",
+    "manages the position with endgame techniques",
+    "positions pieces effectively at the endgame",
+    "concentrates on endgame maneuvers",
+    "manages the endgame with piece coordination",
+    "activates the king before the endgame ends",
+    "makes cautious moves in the endgame for position improvement"
+  ],
+  "branch_checking": [
+    "ensures the enemy king is constantly in check",
+    "keeps the opponent's king on the defensive by making continuous checks",
+    "maintains constant pressure on the opponent's king through numerous checks",
+    "forces the opponent to move their king frequently in response to your checks",
+    "continuously applies pressure on the enemy king with frequent checks",
+    "ensures the opponent's king is constantly subjected to checks",
+    "constantly challenges the enemy king with multiple checks",
+    "keeps the opponent's king under relentless attack with frequent checks"
+  ],
+  "branch_capture": [
+    "engages in a blitz-style game with many captures",
+    "piles on the attacks by making numerous captures",
+    "plays a game where pieces are constantly exchanged for material gain",
+    "scores points through frequent trades and endgame battles",
+    "chases down weaknesses with quick exchanges and grabs",
+    "races for advantage with intense piece-to-piece exchanges",
+    "makes tactical exchanges to secure material superiority",
+    "balances gains and losses with strategic exchanges"
+  ],
+  "branch_quiet": [
+    "prefers tranquil, unforcing tactical maneuvers over incessant captures and threats",
+    "chooses contemplative, non-intrusive strategic tactics over rapid exchanges",
+    "opt for serene, non-aggressive positional chess over frequent checks",
+    "likes subtle, non-imposing strategic moves over continuous attacks",
+    "prefers serene, non-interfering strategic gameplay over aggressive exchanges",
+    "prefers peaceful, non-disruptive strategic chess over relentless, competitive maneuvers",
+    "enjoys tranquil, non-threatening strategic chess over quick, disruptive actions",
+    "prefers calm, non-challenging tactical chess over constant pressure"
+  ],
+  "cond_neglect_recapture": [
+    "prefers to skip obvious counters to engage in creative responses",
+    "deliberately declines to resolve potential checks to provoke counterattacks",
+    "considers it better to ignore simple reversals for intricate strategies",
+    "often skips checkmate attempts for creative interim maneuvers",
+    "repeatedly ignores defensive options for dynamic offensives",
+    "prefers to skip captures for strategic maneuvers ahead",
+    "selects plays that avoid simple recapture options for more complex strategies",
+    "prefers to delay recapture chances for deeper counterattacks"
+  ]
+}

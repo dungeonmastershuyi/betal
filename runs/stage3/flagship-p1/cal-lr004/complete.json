@@ -1,0 +1,59 @@
+{
+  "finished": "2026-12-12T21:41:16+08:00",
+  "trained_epochs": 8,
+  "selected_epoch": 6,
+  "stop_reason": "epoch limit",
+  "trainable_parameters": 10503587,
+  "train_means": {
+    "value": 0.4984916561129524,
+    "style_stm": 0.20624896401146053,
+    "style_opp": 0.20629587908934047
+  },
+  "validation": {
+    "positions": 87727,
+    "batches": 343,
+    "total_loss": 0.5646344167358339,
+    "constant_total_loss": 0.5774665494966191,
+    "value_bce": 0.6736577550660762,
+    "value_constant_bce": 0.6931421023320058,
+    "style_bce": 0.4919521615722964,
+    "style_stm_bce": 0.49193712222490127,
+    "style_opp_bce": 0.4919672009196914,
+    "style_constant_bce": 0.5003495142730281,
+    "mean_target_value": 0.49840414011649775,
+    "mean_target_style_stm": 0.19985820916526595,
+    "mean_target_style_opp": 0.1998835773753894,
+    "mean_pred_value": 0.4836778290055876,
+    "value_brier": 0.17413976599184258,
+    "mean_pred_style_stm": 0.21063947501732502,
+    "mean_pred_style_opp": 0.21023215134660445,
+    "style_rmse": 0.18040154419535667,
+    "style_agreement": {
+      "game_sides": 2000,
+      "overall_style_correlation": 0.45516340898683083,
+      "centered_within_outcome_correlation": 0.45308579882544864,
+      "grouped_by_result": {
+        "loss": {
+          "game_sides": 730,
+          "correlation": 0.4517362931906755
+        },
+        "draw": {
+          "game_sides": 540,
+          "correlation": 0.46029793480764747
+        },
+        "win": {
+          "game_sides": 730,
+          "correlation": 0.44915394898380323
+        }
+      }
+    }
+  },
+  "first_epoch_started": "2026-12-12T21:40:13+08:00",
+  "config_sha256": "5710b18f8c9f89fdcb491a3a671dad41a9d4a45a21a1702adea7755746d9394f",
+  "files": {
+    "config.json": "5710b18f8c9f89fdcb491a3a671dad41a9d4a45a21a1702adea7755746d9394f",
+    "game-split.csv": "44d04ecab0635d395d1b2146b8ac504cbeef691aad4e2d684aef6e9d700bb4ef",
+    "teacher.pt": "eb9123bc60d49ea397178b4c95e6c00adebf3453c42e76ebf582bb08e0ea3178",
+    "curve.json": "043e907577ca783a2663b5816bd0b8941c997a16eb2fd2b433b74b0231eaab3b"
+  }
+}

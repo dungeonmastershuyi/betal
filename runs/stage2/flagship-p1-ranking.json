@@ -1,0 +1,9 @@
+{
+  "prompt": "White creates immediate tactical threats with quiet moves while Black reinforces attacked pieces defensively.",
+  "checkpoint_sha256": "90586b58ddfe60c6328326cd05e1529cbece870132e7f92bd937692b7e7045ce",
+  "export_sha256": "aa493c76bedb688a1861243abed94ea8f669bac50d5fac52ac562a0bdfb395d4",
+  "release_manifest_sha256": "d3e38efc6219249d7b4e4b295a69b2eb50634224526b79271318f17fbf42e852",
+  "cohort_sha256": "5a3ab2ac27911b81a8831cdfbad5f1c9db738cc8113f6cf93100144794fbae61",
+  "max_softmax": 0.000551062477367463,
+  "min_softmax": 2.947268268865348e-07
+}

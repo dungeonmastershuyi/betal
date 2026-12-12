@@ -1,0 +1,41 @@
+{
+  "rule_version": "betal-phase-v2-weighted",
+  "created_at": "2026-12-12T19:54:01+08:00",
+  "source": "frozen-v1",
+  "source_sha256": "d3e38efc6219249d7b4e4b295a69b2eb50634224526b79271318f17fbf42e852",
+  "cohort_path": "data/derived/style-evaluator-v1-pilot/cohort.txt",
+  "cohort_sha256": "5a3ab2ac27911b81a8831cdfbad5f1c9db738cc8113f6cf93100144794fbae61",
+  "output_csv": "cohort-20k.csv",
+  "output_sha256": "00d7428f678f4f0e36583ea1b78b8f5d6be0f24f1a17eb24f256a566190bcd76",
+  "code_sha256": {
+    "phase_rules.py": "b0b712a8b2d01bfac32b1bbe2c975b7fef1858075aebf3aab8227ec8809bef55",
+    "split_phases.py": "3f06faf848c4ae511477a1374c9c25d21609db64c1a6d158537c45ef4aaf6363"
+  },
+  "games": 20000,
+  "positions": 1737043,
+  "reached_middlegame": 19656,
+  "reached_endgame": 11675,
+  "position_counts": {
+    "opening": 447383,
+    "middlegame": 743062,
+    "endgame": 546598
+  },
+  "position_shares": {
+    "opening": 0.257554,
+    "middlegame": 0.427774,
+    "endgame": 0.314672
+  },
+  "middlegame_reasons": {
+    "black_back_rank": 1933,
+    "both_developed": 12511,
+    "material": 1135,
+    "none": 344,
+    "white_back_rank": 4077
+  },
+  "endgame_reasons": {
+    "material": 4655,
+    "none": 8325,
+    "queenless_material": 7020
+  },
+  "wall_seconds": 7.789
+}

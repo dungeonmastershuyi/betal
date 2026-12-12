@@ -1,0 +1,58 @@
+# Python & OS artifacts
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.DS_Store
+Thumbs.db
+*.tmp
+tmp-*
+
+# Environment & local secrets
+.env
+.env.local
+.venv/
+
+# Editor / agent metadata
+.vscode/
+AGENTS.md
+
+# Large binary weights, caches, databases, and raw training outputs
+*.pt
+*.pth
+*.bin
+*.safetensors
+*.npy
+*.npz
+*.sqlite
+*.sqlite3
+*.csv
+*.csv.gz
+*.jsonl
+*.pgn
+*.pgn.gz
+*.log
+*.lock
+*.part
+*.zip
+
+# Cached Hugging Face models & training run weight directories
+runs/stage2/hf-cache/
+runs/stage3/flagship-p1/fit/
+runs/**/epochs/
+runs/**/checkpoint/
+runs/**/phase*/
+runs/**/cache/
+
+# Keep reproducible paper receipts, manifests, and evaluation JSONs
+!runs/PAPER_RESULTS.md
+!runs/stage1/cohort-20k.manifest.json
+!runs/stage2/mece-cache-20k.manifest.json
+!runs/stage2/llm-prompts/manifest.json
+!runs/stage2/encoder/metrics.json
+!runs/stage2/ranker/complete.json
+!runs/stage2/flagship-p1-ranking.json
+!runs/stage3/flagship-p1/cal-lr004/test-eval.json
+!runs/stage3/flagship-p1/cal-lr004/curve.json
+!runs/stage4/flagship-p1/selfplay/complete.json
+!runs/stage4/flagship-p1/final-test-eval/results.json

@@ -1,0 +1,45 @@
+{
+  "architecture": "DualHeadHalfKP(256x2)-32-32-(1v+2s)-v1",
+  "feature_set": "HalfKP-40960-rotate180-v1",
+  "seed": 20261212,
+  "cache_manifest_sha256": "120cd1a29167c8bdd7cd5bdf3c5a52b08aea0f9dbcf4709271e5812052a23650",
+  "positions_manifest_sha256": "5075e48107e9ab7745f4780cef38cbc612a14e91ea0e4d8b63bbb69493ce3b82",
+  "prompt": "White creates immediate tactical threats with quiet moves while Black reinforces attacked pieces defensively.",
+  "style_target": "betal-ceta-m2-tv:p_norm(Q_0.99)*ceta(g,side,phase)",
+  "value_weight": 0.4,
+  "style_weight": 0.6,
+  "minimum_epochs": 4,
+  "maximum_epochs": 8,
+  "patience": 2,
+  "min_delta": 0.0001,
+  "batch_size": 256,
+  "learning_rate": 0.04,
+  "optimizer": "SGD without momentum",
+  "threads": 4,
+  "device": "cpu",
+  "validation_only": true,
+  "torch": "2.14.1",
+  "numpy": "2.5.3",
+  "split_sha256": "44d04ecab0635d395d1b2146b8ac504cbeef691aad4e2d684aef6e9d700bb4ef",
+  "split_counts": {
+    "train": {
+      "games": 18000,
+      "positions": 1562641
+    },
+    "validation": {
+      "games": 1000,
+      "positions": 87727
+    },
+    "test": {
+      "games": 1000,
+      "positions": 86675
+    }
+  },
+  "code_sha256": {
+    "train_crazy_teacher.py": "bd1565c684d7ca61d688e6aeba7a5679bba28676f2b5cde911fac36c8aecc102",
+    "dual_nnue.py": "61509b08f5e2f5160b591e7ab08c60315a8ae7f0ff7ca99c1dd21aa7f420f8ab",
+    "prepare_stage3_cache.py": "82214277ce4e72a1145c4ccab1f725a6a404a6c1dab851352d8aef2428247e2f"
+  },
+  "selection": "Lowest validation weighted total_loss (0.4*value_bce + 0.6*style_bce) across whole epochs. Evaluate reserved test split once on selected model unless --validation-only.",
+  "order": "PCG64 permutation of all training positions once per epoch via SeedSequence([seed, epoch, 3])."
+}

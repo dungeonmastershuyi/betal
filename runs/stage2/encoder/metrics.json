@@ -1,0 +1,326 @@
+{
+  "started": "2026-12-12T21:27:45.430500+08:00",
+  "hyperparameters": {
+    "device": "mps",
+    "length": 128,
+    "batch_size": 64,
+    "epochs": 4,
+    "schedule_epochs": null,
+    "min_epochs": 3,
+    "patience": 2,
+    "validation_only": false,
+    "lr": 5e-05,
+    "eval_chunks_per_type": 1400,
+    "seed": 7411,
+    "literature_hash": "8de246abb8eb4c63066e90b323462ca0d369768dab58444753c655131a8f41e2",
+    "base_revision": "387825ce42dbb39b87911cdf8e383ee3b25184f8",
+    "trainer_sha256": "23b026a91d0706e2f53879c2f374ee3ad508947f5601c837d5f053234fc2f355",
+    "masking_code_sha256": "7adb6581558d5348c458c5b1d723e430a2879b39bd73d40afbc99df74d175e14"
+  },
+  "input": {
+    "train": {
+      "content_wordpieces": {
+        "books": 1305123,
+        "commentary": 193814,
+        "periodicals": 1672855
+      },
+      "chunks": {
+        "books": 10500,
+        "commentary": 1577,
+        "periodicals": 13384
+      }
+    },
+    "validation": {
+      "content_wordpieces": {
+        "books": 36344,
+        "commentary": 9203,
+        "periodicals": 21626
+      },
+      "chunks": {
+        "books": 294,
+        "commentary": 75,
+        "periodicals": 174
+      }
+    },
+    "test": {
+      "content_wordpieces": {
+        "commentary": 13671,
+        "periodicals": 400197,
+        "books": 57810
+      },
+      "chunks": {
+        "commentary": 113,
+        "periodicals": 3202,
+        "books": 469
+      }
+    }
+  },
+  "epochs": [
+    {
+      "epoch": 1,
+      "updates": 398,
+      "cumulative_updates": 398,
+      "validation_loss_reduction": 0.533242736381681,
+      "train_loss": 3.3725400893864266,
+      "masked_tokens": 475532,
+      "accuracy": 0.414529411269904,
+      "validation": {
+        "macro_loss": 3.0267757342017454,
+        "by_source_type": {
+          "books": {
+            "mean_loss": 3.1765340896090275,
+            "masked_accuracy": 0.4342910101946246,
+            "masked_tokens": 5395,
+            "exp_mean_loss": 23.963553923574214,
+            "batches": 5
+          },
+          "commentary": {
+            "mean_loss": 3.0480860208248983,
+            "masked_accuracy": 0.4366306027820711,
+            "masked_tokens": 1294,
+            "exp_mean_loss": 21.074968744470013,
+            "batches": 2
+          },
+          "periodicals": {
+            "mean_loss": 2.855707092171311,
+            "masked_accuracy": 0.4759718396082032,
+            "masked_tokens": 3267,
+            "exp_mean_loss": 17.386726880640452,
+            "batches": 3
+          }
+        }
+      },
+      "elapsed_seconds": 68.33083083399106
+    },
+    {
+      "epoch": 2,
+      "updates": 398,
+      "cumulative_updates": 796,
+      "validation_loss_reduction": 0.10903648279381306,
+      "train_loss": 3.1385353490460943,
+      "masked_tokens": 476173,
+      "accuracy": 0.4349658632471812,
+      "validation": {
+        "macro_loss": 2.9177392514079323,
+        "by_source_type": {
+          "books": {
+            "mean_loss": 3.101479736050596,
+            "masked_accuracy": 0.4448563484708063,
+            "masked_tokens": 5395,
+            "exp_mean_loss": 22.23082270471919,
+            "batches": 5
+          },
+          "commentary": {
+            "mean_loss": 2.8771671747682266,
+            "masked_accuracy": 0.4559505409582689,
+            "masked_tokens": 1294,
+            "exp_mean_loss": 17.763879868485024,
+            "batches": 2
+          },
+          "periodicals": {
+            "mean_loss": 2.774570843404975,
+            "masked_accuracy": 0.4882154882154882,
+            "masked_tokens": 3267,
+            "exp_mean_loss": 16.031745389854212,
+            "batches": 3
+          }
+        }
+      },
+      "elapsed_seconds": 67.07672999997158
+    },
+    {
+      "epoch": 3,
+      "updates": 398,
+      "cumulative_updates": 1194,
+      "validation_loss_reduction": 0.04300168315386177,
+      "train_loss": 3.0551310188679315,
+      "masked_tokens": 475127,
+      "accuracy": 0.44333199334072787,
+      "validation": {
+        "macro_loss": 2.8747375682540706,
+        "by_source_type": {
+          "books": {
+            "mean_loss": 3.068259462413134,
+            "masked_accuracy": 0.4483781278962002,
+            "masked_tokens": 5395,
+            "exp_mean_loss": 21.504440795066486,
+            "batches": 5
+          },
+          "commentary": {
+            "mean_loss": 2.8199763080620506,
+            "masked_accuracy": 0.4613601236476043,
+            "masked_tokens": 1294,
+            "exp_mean_loss": 16.776453200743216,
+            "batches": 2
+          },
+          "periodicals": {
+            "mean_loss": 2.7359769342870277,
+            "masked_accuracy": 0.4882154882154882,
+            "masked_tokens": 3267,
+            "exp_mean_loss": 15.424805098575604,
+            "batches": 3
+          }
+        }
+      },
+      "elapsed_seconds": 67.39329366700258
+    },
+    {
+      "epoch": 4,
+      "updates": 398,
+      "cumulative_updates": 1592,
+      "validation_loss_reduction": 0.01625670187995709,
+      "train_loss": 3.0264437890059472,
+      "masked_tokens": 474823,
+      "accuracy": 0.4464337237244194,
+      "validation": {
+        "macro_loss": 2.8584808663741135,
+        "by_source_type": {
+          "books": {
+            "mean_loss": 3.0552877122986857,
+            "masked_accuracy": 0.44819277108433736,
+            "masked_tokens": 5395,
+            "exp_mean_loss": 21.2272920013926,
+            "batches": 5
+          },
+          "commentary": {
+            "mean_loss": 2.8015327390968525,
+            "masked_accuracy": 0.4598145285935085,
+            "masked_tokens": 1294,
+            "exp_mean_loss": 16.46987145062496,
+            "batches": 2
+          },
+          "periodicals": {
+            "mean_loss": 2.718622147726801,
+            "masked_accuracy": 0.4921946740128558,
+            "masked_tokens": 3267,
+            "exp_mean_loss": 15.15942040657036,
+            "batches": 3
+          }
+        }
+      },
+      "elapsed_seconds": 67.61368312500417
+    }
+  ],
+  "selected_epoch": 4,
+  "best_validation": 2.8584808663741135,
+  "objective": "Dynamic MLM, 15% content tokens, 80/10/10 corruption, 5% linear warmup then linear decay.",
+  "selection": "Choose lowest equal-weight mean of validation loss over source types, including epoch zero. Stop after 2 consecutive epochs without 0.002 meaningful improvement, minimum 3 epochs.",
+  "trainable_parameters": 11201594,
+  "script_sha256": "23b026a91d0706e2f53879c2f374ee3ad508947f5601c837d5f053234fc2f355",
+  "base_validation": {
+    "macro_loss": 3.5600184705834264,
+    "by_source_type": {
+      "books": {
+        "mean_loss": 3.543915381709992,
+        "masked_accuracy": 0.4139017608897127,
+        "masked_tokens": 5395,
+        "exp_mean_loss": 34.60213487362225,
+        "batches": 5
+      },
+      "commentary": {
+        "mean_loss": 3.879294158870691,
+        "masked_accuracy": 0.3740340030911901,
+        "masked_tokens": 1294,
+        "exp_mean_loss": 48.39004732861094,
+        "batches": 2
+      },
+      "periodicals": {
+        "mean_loss": 3.256845871169596,
+        "masked_accuracy": 0.43954698500153044,
+        "masked_tokens": 3267,
+        "exp_mean_loss": 25.96750298755498,
+        "batches": 3
+      }
+    }
+  },
+  "selected_validation": {
+    "macro_loss": 2.8584808663741135,
+    "by_source_type": {
+      "books": {
+        "mean_loss": 3.0552877122986857,
+        "masked_accuracy": 0.44819277108433736,
+        "masked_tokens": 5395,
+        "exp_mean_loss": 21.2272920013926,
+        "batches": 5
+      },
+      "commentary": {
+        "mean_loss": 2.8015327390968525,
+        "masked_accuracy": 0.4598145285935085,
+        "masked_tokens": 1294,
+        "exp_mean_loss": 16.46987145062496,
+        "batches": 2
+      },
+      "periodicals": {
+        "mean_loss": 2.718622147726801,
+        "masked_accuracy": 0.4921946740128558,
+        "masked_tokens": 3267,
+        "exp_mean_loss": 15.15942040657036,
+        "batches": 3
+      }
+    }
+  },
+  "selected_test": {
+    "macro_loss": 2.883921675118191,
+    "by_source_type": {
+      "books": {
+        "mean_loss": 2.471354180818991,
+        "masked_accuracy": 0.5073766712770862,
+        "masked_tokens": 8676,
+        "exp_mean_loss": 11.838467427336338,
+        "batches": 8
+      },
+      "commentary": {
+        "mean_loss": 3.0443215572423745,
+        "masked_accuracy": 0.4377120698012603,
+        "masked_tokens": 2063,
+        "exp_mean_loss": 20.995781933575774,
+        "batches": 2
+      },
+      "periodicals": {
+        "mean_loss": 3.136089287293207,
+        "masked_accuracy": 0.44653008278966844,
+        "masked_tokens": 26211,
+        "exp_mean_loss": 23.013690714445378,
+        "batches": 22
+      }
+    }
+  },
+  "base_test": {
+    "macro_loss": 3.5846840396822266,
+    "by_source_type": {
+      "books": {
+        "mean_loss": 3.069129066403531,
+        "masked_accuracy": 0.46680497925311204,
+        "masked_tokens": 8676,
+        "exp_mean_loss": 21.523149275898962,
+        "batches": 8
+      },
+      "commentary": {
+        "mean_loss": 4.087688205430534,
+        "masked_accuracy": 0.36063984488608825,
+        "masked_tokens": 2063,
+        "exp_mean_loss": 59.60194486074165,
+        "batches": 2
+      },
+      "periodicals": {
+        "mean_loss": 3.5972348472126146,
+        "masked_accuracy": 0.40509709663881577,
+        "masked_tokens": 26211,
+        "exp_mean_loss": 36.497174521148494,
+        "batches": 22
+      }
+    }
+  },
+  "stop_reason": "epoch_cap",
+  "best_at_cap": true,
+  "checkpoint_files": {
+    "config.json": "bd7129470d6eb3453578ed0de41f9915aa88df006426e8c849e9318067078487",
+    "model.safetensors": "d9858a831100a6a3c50dc3cc812138d340f41234fac43b7303bbc961de5b9fd8",
+    "special_tokens_map.json": "b6d346be366a7d1d48332dbc9fdf3bf8960b5d879522b7799ddba59e76237ee3",
+    "tokenizer.json": "d241a60d5e8f04cc1b2b3e9ef7a4921b27bf526d9f6050ab90f9267a1f9e5c66",
+    "tokenizer_config.json": "e711904cac23112776b678356ccf702cf934babaa01125f698ac43bf9ad38e73",
+    "vocab.txt": "07eced375cec144d27c900241f3e339478dec958f92fddbc551f295c992038a3"
+  },
+  "finished": "2026-12-12T21:32:20.441002+08:00",
+  "wall_seconds_this_invocation": 276.0768558749696
+}
